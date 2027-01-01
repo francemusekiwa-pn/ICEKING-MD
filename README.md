@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=00ff9d&center=true&vCenter=true&width=900&height=90&lines=DEX-BOT-MD+v5.1.0;Multi-Device+WhatsApp+Bot;133+Commands+%7C+DEX+SHYAM+TECH" alt="DEX-BOT-MD" />
 
-<img src="https://github.com/Dexsam07/DEX-BOT-MD/raw/main/assets/bot_image.jpg" alt="DEX-BOT-MD Banner" width="580"/>
+<img src="https://github.com/francemusekiwa-pn/ICEKING-MD/raw/main/assets/SGN_03_26_2026_1774543732991.png" alt="ICEKING-MD Banner" width="580"/>
 
 ### 🤖 ICE-KING-MD — WhatsApp Multi-Device Bot
 **Developed by · EVANGEL  TECH**
