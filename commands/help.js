@@ -27,7 +27,7 @@ function generateHelpMessage() {
   message += `║  Version  ✦  ${settings.version || '5.1.0'}\n`;
   message += `║  Owner    ✦  ${settings.botOwner || 'Evangel Musekiwa'}\n`;
   message += `║  Commands ✦  ${total}\n`;
-  message += `║  Prefix   ✦  ${prefix}\n`;
+  message += `║  Prefix   ✦  ${prefix}\n`;  message += `┃ Channel  ◆ https://whatsapp.com/channel/0029Vb9nTYVHbFVEQblOwg2X\n`;
   message += '╚══════════════════════════════════════╝\n';
 
   for (const cat of [...byCategory.keys()].sort()) {
