@@ -2,7 +2,7 @@ const settings = require('../settings');
 const fs = require('fs');
 const path = require('path');
 
-// DEX-BOT-MD premium menu — commands registry se auto-generate hota hai,
+// ICE-KING-MD premium menu — commands registry se auto-generate hota hai,
 // isliye menu ka count hamesha asal registered commands ke barabar rehta hai.
 function generateHelpMessage() {
   const commandHandler = require('../lib/commandHandler');
@@ -21,11 +21,11 @@ function generateHelpMessage() {
 
   let message = '';
   message += '╔══════════════════════════════════════╗\n';
-  message += '║        🤖  DEX-BOT-MD  🤖            ║\n';
-  message += '║        DEX SHYAM TECH                ║\n';
+  message += '║        🤖  ICE-KING-MD  🤖            ║\n';
+  message += '║        EVANGEL TECH                ║\n';
   message += '╠══════════════════════════════════════╣\n';
   message += `║  Version  ✦  ${settings.version || '5.1.0'}\n`;
-  message += `║  Owner    ✦  ${settings.botOwner || 'Dex Shyam Chaudhari'}\n`;
+  message += `║  Owner    ✦  ${settings.botOwner || 'Evangel Musekiwa'}\n`;
   message += `║  Commands ✦  ${total}\n`;
   message += `║  Prefix   ✦  ${prefix}\n`;
   message += '╚══════════════════════════════════════╝\n';
@@ -38,7 +38,7 @@ function generateHelpMessage() {
   }
   message += '\n╔══════════════════════════════════════╗\n';
   message += '║   Join our channel for updates!      ║\n';
-  message += '║   DEX SHYAM TECH                     ║\n';
+  message += '║   ICE KING TECH                     ║\n';
   message += `║   Total Commands : ${total}\n`;
   message += '╚══════════════════════════════════════╝';
   return message;
@@ -51,7 +51,7 @@ async function helpCommand(sock, chatId, message) {
     isForwarded: true,
     forwardedNewsletterMessageInfo: {
       newsletterJid: '120363406449026172@newsletter',
-      newsletterName: 'DEX SHYAM TECH',
+      newsletterName: 'ICE KING TECH',
       serverMessageId: -1
     }
   };
