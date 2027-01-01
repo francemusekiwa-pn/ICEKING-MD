@@ -5,7 +5,7 @@
 <img src="https://github.com/Dexsam07/DEX-BOT-MD/raw/main/assets/bot_image.jpg" alt="DEX-BOT-MD Banner" width="580"/>
 
 ### 🤖 ICE-KING-MD — WhatsApp Multi-Device Bot
-**Developed by Dex Shyam Chaudhari · EVANGEL  TECH**
+**Developed by · EVANGEL  TECH**
 
 <p>
   <a href="https://github.com/Dexsam07/DEX-BOT-MD/stargazers"><img src="https://img.shields.io/github/stars/Dexsam07/DEX-BOT-MD?color=FFD700&style=for-the-badge&logo=github&logoColor=white" alt="Stars"/></a>
