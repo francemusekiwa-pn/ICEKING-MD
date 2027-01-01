@@ -8,7 +8,7 @@
 **Developed by · EVANGEL  TECH**
 
 <p>
-  <a href="https://github.com/Dexsam07/DEX-BOT-MD/stargazers"><img src="https://img.shields.io/github/stars/Dexsam07/DEX-BOT-MD?color=FFD700&style=for-the-badge&logo=github&logoColor=white" alt="Stars"/></a>
+<a href="https://whatsapp.com/channel/0029Vb9nTYVHbFVEQblOwg2X"><img title="Join WhatsApp Channel" src="https://img.shields.io/badge/Join-ICEKING--MD%20Channel-green?style=for-the-badge&logo=whatsapp"></a>  
   <a href="https://github.com/Dexsam07/DEX-BOT-MD/network/members"><img src="https://img.shields.io/github/forks/Dexsam07/DEX-BOT-MD?color=00ff9d&style=for-the-badge&logo=github&logoColor=white" alt="Forks"/></a>
   <a href="https://github.com/Dexsam07/DEX-BOT-MD/commits/main"><img src="https://img.shields.io/github/last-commit/Dexsam07/DEX-BOT-MD?color=9d4edd&style=for-the-badge&logo=github&logoColor=white" alt="Last Commit"/></a>
   <a href="https://github.com/Dexsam07/DEX-BOT-MD/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Dexsam07/DEX-BOT-MD?color=brightgreen&style=for-the-badge" alt="License"/></a>
