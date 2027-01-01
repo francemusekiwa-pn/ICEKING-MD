@@ -56,7 +56,7 @@
   </a>
 </p>
 
-Channel: **DEX SHYAM TECH** · WhatsApp Channel: https://whatsapp.com/channel/0029VbBgXTsKwqSKZKy38w2o
+Channel: **ICE KING MD** · WhatsApp Channel: 
 
 ---
 
@@ -137,7 +137,7 @@ Ye project WhatsApp se affiliated nahi hai. Bot ka galat istemal (spam/bulk) kar
 <a href="https://whatsapp.com/channel/0029VbBgXTsKwqSKZKy38w2o"><img src="https://img.shields.io/badge/Join-WhatsApp%20Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Channel"/></a>
 <a href="https://wa.me/639542842622"><img src="https://img.shields.io/badge/Contact-%2B63%20954%20284%202622-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Contact"/></a>
 
-**Developed with ❤️ by Dex Shyam Chaudhari**
-**© 2026 DEX SHYAM TECH**
+**Developed with ❤️ by ICE KING**
+**© 2027 ICE KING TECH**
 
 </div>
