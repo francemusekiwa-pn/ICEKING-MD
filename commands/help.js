@@ -56,7 +56,7 @@ async function helpCommand(sock, chatId, message) {
     }
   };
   try {
-    const imagePath = path.join(__dirname, '../assets/bot_image.jpg');
+        const imagePath = path.join(__dirname, '../assets/SGN_03_26_2026_1774543732991.png');
     if (fs.existsSync(imagePath)) {
       await sock.sendMessage(chatId, {
         image: fs.readFileSync(imagePath),
