@@ -11,7 +11,7 @@ const settings = {
   description: "ICE-KING-MD — WhatsApp multi-device bot by Evangel Musekiwa (King bot md ).",
   version: "5.1.0",
   prefixes: ['.'],
-  updateZipUrl: https://github.com/francemusekiwa-pn/ICEKING-MD,
+  updateZipUrl: https://github.com/francemusekiwa-pn/ICEKING-MD",
 };
 
 module.exports = settings;
